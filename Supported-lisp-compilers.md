@@ -1,0 +1,23 @@
+**The following compilers have been tested and found to work as expected:**
+ - Steel Bank Common Lisp (SBCL) 1.3.7
+ - Clozure CL (CCL) 1.11, for which the following workarounds are in place:
+  * (fix submitted) [external-program:signal-process will signal an error if the process has exited](https://github.com/sellout/external-program/issues/32)
+
+**The following compilers currently cannot be supported:**
+ - Embeddable Common-Lisp (ECL), for the following reasons:
+  * (showstopper) lacks a function to terminate a process (or more generally send signals)
+  * (showstopper) [Obscure problem with `asdf:program-op` and UIOP](https://github.com/svetlyak40wt/test-ecl-crash)
+ - ManKai Common Lisp (MKCL), for the following reasons:
+  * (showstopper) lacks a function to query a process for its status
+  * (showstopper) bundled ASDF is too old
+  * (annoying) lacks a function that waits for a process to terminate
+  * (fix submitted) [no external-program support](https://github.com/sellout/external-program/pull/34)
+ - CMU Common Lisp (CMUCL), for the following reasons:
+  * (showstopper) command line arguments in standalone executable end up frozen at compile-time **(TODO: report)**
+  * (annoying) [external-program:start is broken](https://github.com/sellout/external-program/issues/12)
+ - CLISP, for the following reasons:
+  * (showstopper) bundled ASDF is too old
+ - GNU Common Lisp (GCL), for the following reasons:
+  * (annoying) `(in-package :cl-user)` works but not `(in-package #:cl-user)` (thereby breaking quicklisp)
+  * (annoying) `(cl:cons 1 2)` works but not `(cl:in-package :cl-user)` (thereby breaking quicklisp)
+  * ...
