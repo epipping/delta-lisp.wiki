@@ -13,7 +13,7 @@
   * (annoying) lacks a function that waits for a process to terminate
   * (fix submitted) [no external-program support](https://github.com/sellout/external-program/pull/34)
  - CMU Common Lisp (CMUCL), for the following reasons:
-  * (showstopper) command line arguments in standalone executable end up frozen at compile-time **(TODO: report)**
+  * (showstopper) [command line arguments are frozen at compile-time](https://bugs.launchpad.net/asdf/+bug/1607988)
   * (annoying) [external-program:start is broken](https://github.com/sellout/external-program/issues/12)
  - CLISP, for the following reasons:
   * (showstopper) bundled ASDF is too old
