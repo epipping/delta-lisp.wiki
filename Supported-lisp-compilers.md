@@ -6,8 +6,9 @@
 
 **The following compilers currently cannot be supported:**
  - Embeddable Common-Lisp (ECL), for the following reasons:
-  * (showstopper) lacks a function to terminate a process (or more generally send signals)
+  * (showstopper) [lacks a function to terminate a process (or more generally send signals)](https://gitlab.com/embeddable-common-lisp/ecl/issues/269)
   * (showstopper) [Obscure problem with `asdf:program-op` and UIOP](https://github.com/svetlyak40wt/test-ecl-crash)
+  * (annoying) [Function to wait for a process to terminate does not work](https://gitlab.com/embeddable-common-lisp/ecl/issues/268)
  - ManKai Common Lisp (MKCL), for the following reasons:
   * (showstopper) lacks a function to query a process for its status
   * (showstopper) bundled ASDF is too old
