@@ -1,5 +1,6 @@
 **The following compilers have been tested and found to work as expected:**
- - Steel Bank Common Lisp (SBCL) 1.3.7
+ - Steel Bank Common Lisp (SBCL) 1.3.7, for which the following workarounds are in place:
+  * (reported) [external-program lacks a function to wait for a process](https://github.com/sellout/external-program/issues/30)
  - Clozure CL (CCL) 1.11, for which the following workarounds are in place:
   * (fix submitted) [external-program:signal-process will signal an error if the process has exited](https://github.com/sellout/external-program/issues/32)
 
