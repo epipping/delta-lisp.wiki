@@ -5,13 +5,7 @@
 **The following compilers currently cannot be supported:**
  - Embeddable Common-Lisp (ECL), for the following reasons:
   * (showstopper) [lacks a function to terminate a process (or more generally send signals)](https://gitlab.com/embeddable-common-lisp/ecl/issues/269)
- - ManKai Common Lisp (MKCL), for the following reasons:
-  * (showstopper) bundled ASDF is too old
  - CMU Common Lisp (CMUCL), for the following reasons:
   * (showstopper) [command line arguments are frozen at compile-time](https://bugs.launchpad.net/asdf/+bug/1607988)
  - CLISP, for the following reasons:
-  * (showstopper) bundled ASDF is too old
- - GNU Common Lisp (GCL), for the following reasons:
-  * (annoying) `(in-package :cl-user)` works but not `(in-package #:cl-user)` (thereby breaking quicklisp)
-  * (annoying) `(cl:cons 1 2)` works but not `(cl:in-package :cl-user)` (thereby breaking quicklisp)
-  * ...
+  * (showstopper) asynchronous processes cannot be interacted with.
