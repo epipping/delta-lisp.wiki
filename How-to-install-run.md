@@ -1,4 +1,4 @@
-Trying out delta-lisp can thus go something like this:
+Trying out delta-lisp can go something like this:
 
 1. Install `sbcl` (or another common lisp implementation). E.g. via
 ```
