@@ -9,7 +9,7 @@ with Homebrew on macOS
 2. Determine if the version of ASDF you are using is recent enough (find out more [here](https://gitlab.common-lisp.net/epipping/asdf/wikis/faqs#how-can-i-tell-which-version-of-asdf-i-am-running)) and upgrade if necessary (find out more [here](https://gitlab.common-lisp.net/epipping/asdf/wikis/faqs#my-favourite-lisp-implementation-uses-an-old-version-of-asdf-how-do-i-upgrade-regardless)).
 
 ```
-git clone --recurse-submodules --branch release https://epipping@gitlab.common-lisp.net/asdf/asdf.git
+git clone --recurse-submodules --branch release https://gitlab.common-lisp.net/asdf/asdf.git
 cd asdf
 sbcl --load ./tools/asdf-tools install-asdf sbcl
 ```
