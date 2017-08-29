@@ -1,7 +1,7 @@
 **The following compilers have been tested and found to work as expected:**
  - Clozure CL (CCL) 1.11
  - LispWorks 6.1
- - Steel Bank Common Lisp (SBCL) 1.3.9
+ - Steel Bank Common Lisp (SBCL) 1.3.20
 
 **The following compilers currently cannot be supported:**
  - Embeddable Common-Lisp (ECL), ManKai Common Lisp (MKCL), for the following reasons:
